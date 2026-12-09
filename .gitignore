@@ -1,0 +1,36 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.vscode/
+.mvn/wrapper/maven-wrapper.jar
+
+# Node / Vaadin frontend
+node_modules/
+package-lock.json
+src/main/frontend/generated/
+src/main/frontend/node_modules/
+vite.generated.ts
+pnpm-lock.yaml
+yarn.lock
+
+# Local database and uploaded documents
+/data/
+/uploads/
+*.mv.db
+*.trace.db
+
+# Eclipse
+bin/
+*.launch
+.apt_generated/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
