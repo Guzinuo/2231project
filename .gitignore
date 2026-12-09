@@ -1,0 +1,14 @@
+/data/
+/target/
+/node_modules/
+/.vaadin/
+/src/main/frontend/generated/
+/src/main/frontend/index.html
+/package.json
+/package-lock.json
+/pnpm-lock.yaml
+/tsconfig.json
+/types.d.ts
+/vite.config.ts
+/vite.generated.ts
+*.pdf
